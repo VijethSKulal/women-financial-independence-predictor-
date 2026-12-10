@@ -219,6 +219,14 @@ st.markdown("""
     color:#0f172a !important;
 }
 
+/* Keep text white on the gradient header and button
+   (more specific than the dark text rules above) */
+.stMarkdown .header h1,
+.stMarkdown .header h4,
+.stButton button [data-testid="stMarkdownContainer"] p{
+    color:white !important;
+}
+
 /* st.info box text */
 [data-testid="stAlert"] p{
     color:#0f172a !important;
